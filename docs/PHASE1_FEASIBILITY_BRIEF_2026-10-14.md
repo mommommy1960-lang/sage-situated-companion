@@ -16,7 +16,7 @@ Ricky Yuan is the Minewing contact for this preliminary SAGE feasibility exchang
 
 - [Minewing official website](https://www.minewingems.com/)
 - [Ricky Yuan public professional profile](https://www.linkedin.com/in/ricky-yuan-9aa1b4375/)
-- [Civic Continuum reviewer dashboard](https://github.com/mommommy1960-lang/commons-sentience-sandbox/blob/main/docs/civic-continuum/DR_THOMAS_REVIEW_DASHBOARD.md)
+- [Civic Continuum reviewer dashboard](https://github.com/mommommy1960-lang/commons-sentience-sandbox/blob/main/docs/civic-continuum/GOVERNANCE_REVIEW_DASHBOARD.md)
 
 ## Non-confidential functional boundaries
 
